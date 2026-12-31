@@ -7,3 +7,4 @@
 ^\.git.*
 ^.*\.Rproj$
 ^\.DS_Store$
+^python$

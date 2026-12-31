@@ -1,0 +1,56 @@
+import gzip
+
+import pandas as pd
+import pytest
+
+import cdslabs
+
+SHAPES = {
+    "car_prices": (4340, 8),
+    "cereal": (77, 16),
+    "gapminder": (10545, 9),
+    "heights": (1050, 2),
+    "movielens": (100004, 7),
+    "murders": (51, 5),
+    "olive": (572, 10),
+    "polls_2008": (131, 2),
+    "tb_microbiome_counts": (247, 30),
+    "tb_microbiome_samples": (30, 6),
+    "tb_nanostring": (179, 108),
+    "tissue_gene_expression": (189, 501),
+    "us_contagious_diseases": (16065, 6),
+}
+
+
+@pytest.mark.parametrize("name", SHAPES)
+def test_shape_matches_r(name):
+    assert cdslabs.load(name).shape == SHAPES[name]
+
+
+def test_all_datasets_are_tested():
+    assert set(cdslabs.datasets()) == set(SHAPES) | {"na_example", "mnist_27", "esl_mixture"}
+
+
+def test_na_example():
+    x = cdslabs.load("na_example")
+    assert isinstance(x, pd.Series)
+    assert len(x) == 1000 and x.isna().sum() == 145
+
+
+def test_datasets_with_two_tables():
+    digits = cdslabs.load("mnist_27")
+    assert digits["train"].shape == (800, 3) and digits["test"].shape == (200, 3)
+    mixture = cdslabs.load("esl_mixture")
+    assert mixture["train"].shape == (200, 3) and mixture["grid"].shape == (6831, 3)
+
+
+def test_files():
+    with gzip.open(cdslabs.file_path("viral.fasta.gz"), "rt") as f:
+        assert sum(line.startswith(">") for line in f) == 83
+
+
+def test_unknown_names_list_the_choices():
+    with pytest.raises(ValueError, match="murders"):
+        cdslabs.load("murder")
+    with pytest.raises(ValueError, match="viral"):
+        cdslabs.file_path("virus")

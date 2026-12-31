@@ -5,3 +5,8 @@ course-files/
 .Rhistory
 *.tar.gz
 *.Rcheck/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+python/build/
+python/dist/

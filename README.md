@@ -11,6 +11,14 @@ install.packages("remotes")
 remotes::install_github("wevanjohnson/cdslabs")
 ```
 
+Using Python? The same datasets are in the [python](python/) folder. In the Terminal in Positron:
+
+```bash
+pip install "https://github.com/wevanjohnson/cdslabs/archive/main.zip#subdirectory=python"
+```
+
+Then load data with `import cdslabs` and `cdslabs.load("murders")`.
+
 ## Use
 
 ```r

@@ -7,7 +7,9 @@ GitHub is always the current version. CRAN gets an occasional numbered release, 
 2. Describe it in `R/data.R`, **with its source**. If it has its own license, add it to `inst/COPYRIGHTS`.
 3. For data about people: replace study IDs with neutral labels, and keep only the columns a lesson needs.
 4. Run `devtools::document()`, then `devtools::check()`.
-5. Add a line to `NEWS.md`, raise the last part of the version in `DESCRIPTION` (0.1.0 to 0.1.1), commit, push, and tag it (`v0.1.1`).
+5. For the Python package: run `data-raw/make_python_data.R`, update the shapes in `python/tests/test_cdslabs.py`, install it with
+   `pip install ./python`, run `pytest python/tests`, and raise the version in `python/pyproject.toml` and `__init__.py`.
+6. Add a line to `NEWS.md`, raise the last part of the version in `DESCRIPTION` (0.1.0 to 0.1.1), commit, push, and tag it (`v0.1.1`).
 
 ## Release to CRAN
 1. Keep the data under 5 MB in total. That is CRAN's general rule.

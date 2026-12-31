@@ -3,3 +3,4 @@
 * First version: 16 datasets and 2 files used in the Rutgers Center for Data Science courses and bootcamps.
 * `get_india_tb()` and `get_hivtb()` download two tuberculosis RNA-seq studies through curatedTBData.
 * `get_course_file()` downloads sequencing reads and genome files for alignment practice.
+* The same datasets are now a Python package too, in the `python` folder.
