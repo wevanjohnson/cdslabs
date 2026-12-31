@@ -172,7 +172,7 @@
 #' Counts of bacterial 16S sequences in airway samples from people with TB and healthy controls. Sample details are in [tb_microbiome_samples].
 #'
 #' @format An integer matrix with 247 rows (microbes) and 30 columns (samples).
-#' @source NCBI BioProject PRJNA242354 (SRA study SRP040549), Human microbiota tuberculosis Targeted Locus, submitted by CorpoGen.
+#' @source Botero LE, Delgado-Serrano L, Cepeda ML, et al. (2014) Respiratory tract clinical sample selection for microbiota analysis in patients with pulmonary tuberculosis. Microbiome 2:29, \doi{10.1186/2049-2618-2-29}. Data: NCBI BioProject PRJNA242354 (SRA study SRP040549).
 #' @examples
 #' dim(tb_microbiome_counts)
 "tb_microbiome_counts"
@@ -190,62 +190,10 @@
 #'   \item{sex}{Sex}
 #'   \item{tissue}{Where the sample was taken}
 #' }
-#' @source NCBI BioProject PRJNA242354 (SRA study SRP040549).
+#' @source See [tb_microbiome_counts].
 #' @examples
 #' table(tb_microbiome_samples$disease, tb_microbiome_samples$tissue)
 "tb_microbiome_samples"
-
-#' RNA-seq in HIV and tuberculosis: counts
-#'
-#' Gene counts from blood RNA-seq of people with HIV, with or without tuberculosis. Reads from SRA were aligned and counted for these courses. Sample details are in [hivtb_samples].
-#'
-#' @format An integer matrix with 25,369 rows (genes) and 33 columns (samples).
-#' @source Verma S, et al. (2018) Tuberculosis in advanced HIV infection is associated with increased expression of IFN-gamma and its downstream targets. BMC Infectious Diseases 18:220, \doi{10.1186/s12879-018-3127-4}. Data: GEO GSE107104 (BioProject PRJNA418996, SRA study SRP125233).
-#' @examples
-#' dim(hivtb_counts)
-"hivtb_counts"
-
-#' RNA-seq in HIV and tuberculosis: samples
-#'
-#' One row per column of [hivtb_counts], in the same order.
-#'
-#' @format A data frame with 33 rows and 3 columns:
-#' \describe{
-#'   \item{sample}{Sample label}
-#'   \item{run}{SRA run}
-#'   \item{disease_status}{`HIV`, `TB-HIV`, or `TB-HIV-ART` (on antiretroviral treatment)}
-#' }
-#' @source See [hivtb_counts].
-#' @examples
-#' table(hivtb_samples$disease_status)
-"hivtb_samples"
-
-#' RNA-seq in tuberculosis and malnutrition, India: counts
-#'
-#' Gene counts from blood RNA-seq, before batch correction. The samples were processed in two batches, which makes this useful for practicing batch correction. Sample details are in [india_tb_samples].
-#'
-#' @format An integer matrix with 19,351 rows (genes) and 89 columns (samples).
-#' @source W. Evan Johnson, Padmini Salgame, and collaborators. Related papers: VanValkenburg A, et al. (2022) Malnutrition leads to increased inflammation and expression of tuberculosis risk signatures in recently exposed household contacts of pulmonary tuberculosis. Frontiers in Immunology 13:1011166, \doi{10.3389/fimmu.2022.1011166}; and Johnson WE, Odom A, Cintron C, et al. (2021) Comparing tuberculosis gene signatures in malnourished individuals using the TBSignatureProfiler. BMC Infectious Diseases 21:106, \doi{10.1186/s12879-020-05598-z}. A further paper on treatment failure is in preparation. Original sample identifiers were replaced for this package.
-#' @examples
-#' dim(india_tb_counts)
-"india_tb_counts"
-
-#' RNA-seq in tuberculosis and malnutrition, India: samples
-#'
-#' One row per column of [india_tb_counts], in the same order.
-#'
-#' @format A data frame with 89 rows and 5 columns:
-#' \describe{
-#'   \item{sample}{Sample label, made for this package}
-#'   \item{tb_status}{`TB` or `LTBI`}
-#'   \item{bmi}{Body mass index}
-#'   \item{nutrition}{`mal` (malnourished) or `well`}
-#'   \item{batch}{Processing batch}
-#' }
-#' @source See [india_tb_counts].
-#' @examples
-#' table(india_tb_samples$tb_status, india_tb_samples$nutrition)
-"india_tb_samples"
 
 #' Breakfast cereals
 #'
@@ -261,7 +209,7 @@
 #'   \item{weight, cups}{Serving size}
 #'   \item{rating}{Rating}
 #' }
-#' @source 1993 Statistical Graphics Exposition, StatLib, Carnegie Mellon University.
+#' @source 1993 Statistical Graphics Exposition, StatLib, Carnegie Mellon University. The version here was shared on Kaggle as 80 Cereals, <https://www.kaggle.com/datasets/crawford/80-cereals>, under CC BY-SA 3.0.
 #' @examples
 #' head(cereal)
 "cereal"
@@ -281,7 +229,7 @@
 #'   \item{transmission}{Manual or automatic}
 #'   \item{owner}{Number of previous owners}
 #' }
-#' @source CarDekho listings, shared on Kaggle as Vehicle dataset.
+#' @source CarDekho listings, shared as Vehicle dataset by N. Birla on Kaggle, <https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho>, under the Open Data Commons Database Contents License 1.0.
 #' @examples
 #' head(car_prices)
 "car_prices"

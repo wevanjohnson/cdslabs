@@ -1,5 +1,9 @@
 ^data-raw$
-^README\.md$
+^\.github$
+^cran-comments\.md$
+^MAINTAINING\.md$
+^EXPERIMENTHUB_LIST\.md$
+^course-files$
 ^\.git.*
 ^.*\.Rproj$
 ^\.DS_Store$

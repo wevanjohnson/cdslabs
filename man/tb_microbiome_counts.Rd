@@ -8,7 +8,7 @@
 An integer matrix with 247 rows (microbes) and 30 columns (samples).
 }
 \source{
-NCBI BioProject PRJNA242354 (SRA study SRP040549), Human microbiota tuberculosis Targeted Locus, submitted by CorpoGen.
+Botero LE, Delgado-Serrano L, Cepeda ML, et al. (2014) Respiratory tract clinical sample selection for microbiota analysis in patients with pulmonary tuberculosis. Microbiome 2:29, \doi{10.1186/2049-2618-2-29}. Data: NCBI BioProject PRJNA242354 (SRA study SRP040549).
 }
 \usage{
 tb_microbiome_counts

@@ -1,3 +1,6 @@
+# Private planning list, and large files that go in a GitHub release
+EXPERIMENTHUB_LIST.md
+course-files/
 .DS_Store
 .Rhistory
 *.tar.gz

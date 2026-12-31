@@ -17,7 +17,7 @@ A data frame with 77 rows and 16 columns:
 }
 }
 \source{
-1993 Statistical Graphics Exposition, StatLib, Carnegie Mellon University.
+1993 Statistical Graphics Exposition, StatLib, Carnegie Mellon University. The version here was shared on Kaggle as 80 Cereals, <https://www.kaggle.com/datasets/crawford/80-cereals>, under CC BY-SA 3.0.
 }
 \usage{
 cereal

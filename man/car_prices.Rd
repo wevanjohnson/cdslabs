@@ -18,7 +18,7 @@ A data frame with 4,340 rows and 8 columns:
 }
 }
 \source{
-CarDekho listings, shared on Kaggle as Vehicle dataset.
+CarDekho listings, shared as Vehicle dataset by N. Birla on Kaggle, <https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho>, under the Open Data Commons Database Contents License 1.0.
 }
 \usage{
 car_prices

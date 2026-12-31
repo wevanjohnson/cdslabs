@@ -16,7 +16,7 @@ A data frame with 30 rows and 6 columns:
 }
 }
 \source{
-NCBI BioProject PRJNA242354 (SRA study SRP040549).
+See [tb_microbiome_counts].
 }
 \usage{
 tb_microbiome_samples

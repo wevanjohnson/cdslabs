@@ -1,0 +1,26 @@
+Package code and documentation: Artistic-2.0.
+
+Datasets taken from the dslabs package (Rafael A. Irizarry and Amy Gill, Artistic-2.0):
+  murders, na_example, gapminder, heights, us_contagious_diseases, movielens, mnist_27,
+  olive, polls_2008, tissue_gene_expression, fertility-two-countries-example.csv
+
+Datasets with their own terms:
+  movielens    GroupLens Research, University of Minnesota. Research use; may be redistributed
+               under the same conditions; no commercial use without permission.
+               https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html
+  car_prices   Open Data Commons Database Contents License 1.0 (DbCL).
+  cereal       CC BY-SA 3.0, as shared on Kaggle.
+
+Public repository data:
+  tb_microbiome_*    NCBI SRA SRP040549 (Botero et al. 2014)
+  viral.fasta.gz     NCBI RefSeq
+
+From the package author and collaborators:
+  tb_nanostring
+
+From The Elements of Statistical Learning (Hastie, Tibshirani, Friedman):
+  esl_mixture
+
+Downloaded when used, not part of the package:
+  get_india_tb(), get_hivtb()   Bioconductor ExperimentHub, through curatedTBData
+  get_course_file()             NCBI SRA SRP125233; UCSC Genome Browser

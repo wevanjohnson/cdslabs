@@ -14,6 +14,7 @@ read about one, including where it came from.
 Useful links:
 \itemize{
   \item \url{https://github.com/wevanjohnson/cdslabs}
+  \item Report bugs at \url{https://github.com/wevanjohnson/cdslabs/issues}
 }
 
 }
@@ -27,7 +28,8 @@ Authors:
 
 Other contributors:
 \itemize{
-  \item Rafael A. Irizarry (Several datasets come from the dslabs package) [contributor]
+  \item Rafael A. Irizarry (Several datasets come from the dslabs package) [contributor, copyright holder]
+  \item Amy Gill (Several datasets come from the dslabs package) [contributor, copyright holder]
 }
 
 }
