@@ -22,6 +22,12 @@ From the package author and collaborators:
 From The Elements of Statistical Learning (Hastie, Tibshirani, Friedman):
   esl_mixture
 
+Only in the Python package:
+  airquality, bod, chickweight, co2, dnase, eustockmarkets, formaldehyde, orange,
+  toothgrowth, ucbadmissions   R datasets package (part of R, GPL-2 | GPL-3); each R help page
+               gives the source
+  nhanes       NHANES package (CRAN); survey data from the US National Center for Health Statistics
+
 Downloaded when used, not part of the package:
   get_india_tb(), get_hivtb()   Bioconductor ExperimentHub, through curatedTBData
   get_course_file()             NCBI SRA SRP125233; UCSC Genome Browser

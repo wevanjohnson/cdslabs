@@ -32,3 +32,22 @@ save_csv(data.frame(x1 = mix$xnew[, 1], x2 = mix$xnew[, 2], prob = as.vector(mix
          "esl_mixture.grid")
 
 file.copy(list.files("inst/extdata", full.names = TRUE), out, overwrite = TRUE)
+
+# Datasets that come with R, with lower-case names and simple columns
+save_csv(airquality, "airquality")
+save_csv(BOD, "bod")
+save_csv(ChickWeight, "chickweight")
+save_csv(DNase, "dnase")
+save_csv(EuStockMarkets, "eustockmarkets")
+save_csv(Formaldehyde, "formaldehyde")
+save_csv(Orange, "orange")
+save_csv(ToothGrowth, "toothgrowth")
+co2_wide <- as.data.frame(matrix(co2, ncol = 12, byrow = TRUE, dimnames = list(NULL, month.abb)))
+save_csv(cbind(year = 1959:1997, co2_wide), "co2")
+admit <- reshape(as.data.frame(UCBAdmissions), direction = "wide", timevar = "Dept",
+                 idvar = c("Admit", "Gender"))
+names(admit) <- sub("Freq.", "Dept_", names(admit), fixed = TRUE)
+save_csv(admit, "ucbadmissions")
+# Needs install.packages("NHANES")
+if (requireNamespace("NHANES", quietly = TRUE))
+  save_csv(NHANES::NHANES[c("ID", "Gender", "Age", "AgeDecade", "Race1", "BPSysAve")], "nhanes")

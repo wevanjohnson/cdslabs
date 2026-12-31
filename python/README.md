@@ -24,6 +24,8 @@ cdslabs.file_path("viral.fasta.gz")        # find a file that comes with the pac
 
 `mnist_27` and `esl_mixture` come as dictionaries of DataFrames, for example `cdslabs.load("mnist_27")["train"]`.
 
+Some datasets that already come with R are included too, so Python users have the same data: `airquality`, `bod`, `chickweight`, `co2` (one row per year), `dnase`, `eustockmarkets`, `formaldehyde`, `orange`, `toothgrowth`, `ucbadmissions` (one column per department), and `nhanes` (six columns from the [NHANES](https://CRAN.R-project.org/package=NHANES) package).
+
 The larger data (`get_india_tb()`, `get_hivtb()`, and `get_course_file()`) are only in the R package for now.
 
 ## Sources

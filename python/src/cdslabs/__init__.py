@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["load", "datasets", "file_path"]
 
 _DATA = Path(__file__).parent / "data"

@@ -21,14 +21,29 @@ SHAPES = {
     "us_contagious_diseases": (16065, 6),
 }
 
+# Datasets that come with R (or its NHANES package), so only Python needs a copy
+FROM_R = {
+    "airquality": (153, 6),
+    "bod": (6, 2),
+    "chickweight": (578, 4),
+    "co2": (39, 13),
+    "dnase": (176, 3),
+    "eustockmarkets": (1860, 4),
+    "formaldehyde": (6, 2),
+    "nhanes": (10000, 6),
+    "orange": (35, 3),
+    "toothgrowth": (60, 3),
+    "ucbadmissions": (4, 8),
+}
 
-@pytest.mark.parametrize("name", SHAPES)
-def test_shape_matches_r(name):
-    assert cdslabs.load(name).shape == SHAPES[name]
+
+@pytest.mark.parametrize("name, shape", (SHAPES | FROM_R).items())
+def test_shape_matches_r(name, shape):
+    assert cdslabs.load(name).shape == shape
 
 
 def test_all_datasets_are_tested():
-    assert set(cdslabs.datasets()) == set(SHAPES) | {"na_example", "mnist_27", "esl_mixture"}
+    assert set(cdslabs.datasets()) == set(SHAPES) | set(FROM_R) | {"na_example", "mnist_27", "esl_mixture"}
 
 
 def test_na_example():
