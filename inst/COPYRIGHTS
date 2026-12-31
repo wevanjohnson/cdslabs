@@ -16,7 +16,7 @@ Public repository data:
   viral.fasta.gz     NCBI RefSeq
 
 From the package author and collaborators:
-  tb_nanostring
+  tb_nanostring, nanostring_annotation.txt
 
 From The Elements of Statistical Learning (Hastie, Tibshirani, Friedman):
   esl_mixture

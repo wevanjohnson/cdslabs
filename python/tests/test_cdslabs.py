@@ -49,6 +49,11 @@ def test_files():
         assert sum(line.startswith(">") for line in f) == 83
 
 
+def test_annotation_file():
+    x = pd.read_csv(cdslabs.file_path("nanostring_annotation.txt"), sep="\t")
+    assert len(x) == 287 and list(x["TB_status"].unique()) == ["TB", "LTBI"]
+
+
 def test_unknown_names_list_the_choices():
     with pytest.raises(ValueError, match="murders"):
         cdslabs.load("murder")
