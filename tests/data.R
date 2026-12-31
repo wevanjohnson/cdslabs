@@ -6,7 +6,8 @@ stopifnot(round(mean(murders$total / murders$population * 1e5), 2) == 2.78)
 # samples line up with counts
 stopifnot(identical(colnames(tb_microbiome_counts), tb_microbiome_samples$run))
 # files
-for (f in c("fertility-two-countries-example.csv", "viral.fasta.gz", "nanostring_annotation.txt"))
+for (f in c("fertility-two-countries-example.csv", "viral.fasta.gz", "nanostring_annotation.txt",
+            "clinic_visits.csv"))
   stopifnot(file.exists(system.file("extdata", f, package = "cdslabs")))
 # download functions: listing and errors work without the internet
 stopifnot(nrow(get_course_file()) == 4)

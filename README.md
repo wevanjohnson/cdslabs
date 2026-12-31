@@ -36,7 +36,7 @@ data(package = "cdslabs")    # list everything
 | Tuberculosis | `tb_nanostring`, `tb_microbiome_counts` and `tb_microbiome_samples`, and `nanostring_annotation.txt` (file) |
 | Genomics | `tissue_gene_expression`, and `viral.fasta.gz` (file) |
 | Machine learning practice | `mnist_27`, `olive`, `movielens`, `polls_2008`, `cereal`, `car_prices`, `esl_mixture` |
-| Coding practice | `na_example`, and `fertility-two-countries-example.csv` (file) |
+| Coding practice | `na_example`, `fertility-two-countries-example.csv` (file), and `clinic_visits.csv` (file): a small, made-up clinic file with common data entry problems |
 
 Open the files with `system.file("extdata", "viral.fasta.gz", package = "cdslabs")`.
 

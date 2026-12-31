@@ -5,3 +5,4 @@
 * `get_course_file()` downloads sequencing reads and genome files for alignment practice.
 * The same datasets are now a Python package too, in the `python` folder.
 * New file: `nanostring_annotation.txt`, health conditions of TB study participants, with neutral labels.
+* New file: `clinic_visits.csv`, a small, made-up clinic file with common data entry problems, for practice reading messy data.

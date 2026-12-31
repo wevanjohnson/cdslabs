@@ -54,6 +54,11 @@ def test_annotation_file():
     assert len(x) == 287 and list(x["TB_status"].unique()) == ["TB", "LTBI"]
 
 
+def test_clinic_file():
+    x = pd.read_csv(cdslabs.file_path("clinic_visits.csv"), dtype={"id": str})
+    assert x.shape == (5, 5) and x["id"].iloc[0] == "001"
+
+
 def test_unknown_names_list_the_choices():
     with pytest.raises(ValueError, match="murders"):
         cdslabs.load("murder")

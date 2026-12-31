@@ -17,6 +17,7 @@ Public repository data:
 
 From the package author and collaborators:
   tb_nanostring, nanostring_annotation.txt
+  clinic_visits.csv (made up for teaching, no real people)
 
 From The Elements of Statistical Learning (Hastie, Tibshirani, Friedman):
   esl_mixture

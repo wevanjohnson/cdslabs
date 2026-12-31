@@ -1,0 +1,6 @@
+id,sex,visit,weight,result
+001,F,2027-01-04,61.2,positive
+002,M,2027-01-11,-99,negative
+003,F,2027-02-01,70.5,not done
+004,M,2027-02-08,82.0,negative
+005,F,2027-02-10,,positive
