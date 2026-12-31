@@ -1,0 +1,16 @@
+Package: cdslabs
+Title: Datasets for Data Science Courses at the Rutgers Center for Data Science
+Version: 0.1.0
+Authors@R: c(
+    person("W. Evan", "Johnson", role = c("aut", "cre"), email = "w.evan.johnson@rutgers.edu"),
+    person("Rafael A.", "Irizarry", role = "ctb", comment = "Several datasets come from the dslabs package"))
+Description: Teaching datasets for data science, biomedical data analysis, and
+    machine learning courses and bootcamps. Includes public health, genomics,
+    tuberculosis, and general practice data, each documented with its source.
+License: Artistic-2.0
+URL: https://github.com/wevanjohnson/cdslabs
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Depends: R (>= 4.1.0)
+Config/roxygen2/version: 8.1.2
