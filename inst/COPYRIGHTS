@@ -12,6 +12,7 @@ Datasets with their own terms:
   cereal       CC BY-SA 3.0, as shared on Kaggle.
 
 Public repository data:
+  nhanes_diet        US National Center for Health Statistics, NHANES 2017-2018 (public domain)
   tb_microbiome_*    NCBI SRA SRP040549 (Botero et al. 2014)
   viral.fasta.gz     NCBI RefSeq
 

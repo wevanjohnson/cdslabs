@@ -1,6 +1,6 @@
 Package: cdslabs
 Title: Datasets for Data Science Courses at the Rutgers Center for Data Science
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: c(
     person("W. Evan", "Johnson", role = c("aut", "cre"), email = "w.evan.johnson@rutgers.edu"),
     person("Rafael A.", "Irizarry", role = c("ctb", "cph"), comment = "Several datasets come from the dslabs package"),

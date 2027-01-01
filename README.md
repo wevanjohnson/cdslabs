@@ -32,7 +32,7 @@ data(package = "cdslabs")    # list everything
 
 | Topic | Datasets |
 |---|---|
-| Public health | `murders`, `gapminder`, `us_contagious_diseases`, `heights` |
+| Public health | `murders`, `gapminder`, `us_contagious_diseases`, `heights`, `nhanes_diet` |
 | Tuberculosis | `tb_nanostring`, `tb_microbiome_counts` and `tb_microbiome_samples`, and `nanostring_annotation.txt` (file) |
 | Genomics | `tissue_gene_expression`, and `viral.fasta.gz` (file) |
 | Machine learning practice | `mnist_27`, `olive`, `movielens`, `polls_2008`, `cereal`, `car_prices`, `esl_mixture` |
