@@ -70,6 +70,38 @@
 #' head(heights)
 "heights"
 
+#' NHANES diet and health survey
+#'
+#' Diet, body measures, blood pressure, and diabetes for US adults aged 20 and over in NHANES
+#' 2017-2018, with one row per person and no missing values.
+#'
+#' To predict `diabetes`, leave out `hba1c`, because it is part of the definition. One day of
+#' food is a rough picture of someone's usual diet. People who were pregnant, had no reliable diet
+#' interview, or had any missing value were left out, and survey weights are not included, so do not
+#' use these data to estimate rates for the US population.
+#'
+#' @format A data frame with 3,709 rows (people) and 28 columns:
+#' \describe{
+#'   \item{person_id}{CDC's public survey number}
+#'   \item{age}{Age in years. Ages over 80 are recorded as 80}
+#'   \item{sex}{`male` or `female`}
+#'   \item{race_ethnicity}{Race and Hispanic origin, six groups}
+#'   \item{education}{Highest level of education, five levels}
+#'   \item{income_poverty_ratio}{Family income divided by the poverty line, up to 5}
+#'   \item{energy_kcal, protein_g, carbohydrate_g, sugar_g, fiber_g, fat_g, saturated_fat_g, cholesterol_mg, sodium_mg, potassium_mg, calcium_mg, iron_mg, vitamin_c_mg, caffeine_mg, alcohol_g}{Food and drink on one day, from an interview}
+#'   \item{bmi, waist_cm}{Body mass index, and waist in centimeters}
+#'   \item{systolic_bp, diastolic_bp}{Blood pressure in mm Hg, the average of up to 3 readings}
+#'   \item{hba1c}{Glycated hemoglobin, percent}
+#'   \item{total_cholesterol}{Total cholesterol, mg/dL}
+#'   \item{diabetes}{`yes` if told by a doctor, or if `hba1c` is 6.5 or higher, otherwise `no`}
+#' }
+#' @source US National Center for Health Statistics, National Health and Nutrition Examination
+#'   Survey 2017-2018, public domain. <https://wwwn.cdc.gov/nchs/nhanes/>
+#' @examples
+#' table(nhanes_diet$diabetes)
+#' boxplot(bmi ~ diabetes, data = nhanes_diet)
+"nhanes_diet"
+
 #' Contagious diseases by US state
 #'
 #' Yearly case counts for hepatitis A, measles, mumps, pertussis, polio, rubella, and smallpox.

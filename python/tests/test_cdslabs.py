@@ -12,6 +12,7 @@ SHAPES = {
     "heights": (1050, 2),
     "movielens": (100004, 7),
     "murders": (51, 5),
+    "nhanes_diet": (3709, 28),
     "olive": (572, 10),
     "polls_2008": (131, 2),
     "tb_microbiome_counts": (247, 30),
@@ -57,6 +58,12 @@ def test_datasets_with_two_tables():
     assert digits["train"].shape == (800, 3) and digits["test"].shape == (200, 3)
     mixture = cdslabs.load("esl_mixture")
     assert mixture["train"].shape == (200, 3) and mixture["grid"].shape == (6831, 3)
+
+
+def test_nhanes_diet_has_one_complete_row_per_person():
+    x = cdslabs.load("nhanes_diet")
+    assert x["person_id"].is_unique and x.notna().all().all()
+    assert x["diabetes"].value_counts().to_dict() == {"no": 2999, "yes": 710}
 
 
 def test_files():

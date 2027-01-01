@@ -1,6 +1,7 @@
 # Rebuilds every dataset in data/. Run from the package folder:
 #   Rscript data-raw/make_data.R <path to rutgersCourses> <path to the unpacked homework2 folder>
 # Needs dslabs (source of several datasets). The TB RNA-seq studies are downloaded by R/fetch.R instead.
+# nhanes_diet is built by make_nhanes_diet.R, straight from CDC.
 a <- commandArgs(TRUE); courses <- a[1]; hw2 <- a[2]
 boot <- file.path(courses, "2026_Summer_BMIHAI_RNAseq_Bootcamp")
 keep <- function(...) save(..., file = file.path("data", paste0(as.character(substitute(list(...)))[2], ".rda")),
