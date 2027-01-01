@@ -40,6 +40,14 @@ data(package = "cdslabs")    # list everything
 
 Open the files with `system.file("extdata", "viral.fasta.gz", package = "cdslabs")`.
 
+## Workshop files
+
+Small, ready-to-use CSV files for single workshops are in [workshops](workshops/). They are not part of the installed package.
+
+| Workshop | Files |
+|---|---|
+| [Kyung Hee University winter program, January 2027](workshops/khu2027/) | TB NanoString, and TB and malnutrition RNA-seq |
+
 ## Larger data, downloaded when you need it
 
 Some data are too large to install with the package. These functions download them once and keep a copy on your computer.

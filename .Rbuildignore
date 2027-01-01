@@ -8,3 +8,4 @@
 ^.*\.Rproj$
 ^\.DS_Store$
 ^python$
+^workshops$
